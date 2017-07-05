@@ -1,4 +1,4 @@
-# idea的常用快捷键如下，下面的快捷键都亲自试用，并有一些和eclipse对比的说明
+# idea的常用快捷键如下:有一些和eclipse对比的说明
 
 alt+f7查找在哪里使用 相当于eclipse的ctrl+shift+G
 
